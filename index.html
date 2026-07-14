@@ -1,14 +1,61 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Título de mi página</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mi Página Bonita</title>
+  <link rel="stylesheet" href="styles.css">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;800&display=swap" rel="stylesheet">
 </head>
 <body>
 
-    <h1>Hola Mundo</h1>
-    <p>Este es mi primer sitio web en HTML.</p>
+  <!-- Navbar -->
+  <nav class="navbar">
+    <div class="logo">✨ MiSitio</div>
+    <ul class="nav-links">
+      <li><a href="#inicio">Inicio</a></li>
+      <li><a href="#servicios">Servicios</a></li>
+      <li><a href="#contacto">Contacto</a></li>
+    </ul>
+  </nav>
+
+  <!-- Hero -->
+  <header id="inicio" class="hero">
+    <div class="hero-content">
+      <h1>Bienvenido a <span>tu nuevo espacio</span></h1>
+      <p>Una página moderna, limpia y elegante hecha con HTML y CSS puro.</p>
+      <button class="btn">Comenzar ahora</button>
+    </div>
+    <div class="blob blob-1"></div>
+    <div class="blob blob-2"></div>
+  </header>
+
+  <!-- Servicios -->
+  <section id="servicios" class="cards-section">
+    <h2>Nuestros Servicios</h2>
+    <div class="cards">
+      <div class="card">
+        <div class="icon">🚀</div>
+        <h3>Rápido</h3>
+        <p>Optimizado para cargar en milisegundos.</p>
+      </div>
+      <div class="card">
+        <div class="icon">🎨</div>
+        <h3>Diseño</h3>
+        <p>Estética moderna y atractiva.</p>
+      </div>
+      <div class="card">
+        <div class="icon">📱</div>
+        <h3>Responsive</h3>
+        <p>Se adapta a cualquier dispositivo.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer id="contacto" class="footer">
+    <p>Hecho con 💜 — © 2026 MiSitio</p>
+  </footer>
 
 </body>
 </html>
